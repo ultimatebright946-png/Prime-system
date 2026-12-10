@@ -1,0 +1,2 @@
+V3 card art refresh
+All card JPGs use cinematic, non-chibi fantasy artwork. Card filenames are preserved to match the existing card roster.

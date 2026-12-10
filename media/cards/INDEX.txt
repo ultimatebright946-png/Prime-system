@@ -1,0 +1,113 @@
+Card pictures (file name = card name, used automatically by the bot)
+
+C001  Goblin Raider            common     goblin-raider.jpg
+C002  Giant Rat                common     giant-rat.jpg
+C003  Cave Spider              common     cave-spider.jpg
+C004  Goblin Chieftain         uncommon   goblin-chieftain.jpg
+C005  Orc Brute                common     orc-brute.jpg
+C006  Rock Lizard              common     rock-lizard.jpg
+C007  Dire Wolf                common     dire-wolf.jpg
+C008  Stone Golem Lord         uncommon   stone-golem-lord.jpg
+C009  Frost Wolf               common     frost-wolf.jpg
+C010  Ice Elf                  common     ice-elf.jpg
+C011  Snow Troll               common     snow-troll.jpg
+C012  Ice Bear King            rare       ice-bear-king.jpg
+C013  Armored Knight           uncommon   armored-knight.jpg
+C014  Imp Mage                 uncommon   imp-mage.jpg
+C015  Shadow Wraith            uncommon   shadow-wraith.jpg
+C016  Demon Knight Commander   rare       demon-knight-commander.jpg
+C017  Magma Drake              uncommon   magma-drake.jpg
+C018  Venom Naga               uncommon   venom-naga.jpg
+C019  Lizardman Elite          uncommon   lizardman-elite.jpg
+C020  Blood Drake              epic       blood-drake.jpg
+C021  Giant Ant Soldier        rare       giant-ant-soldier.jpg
+C022  Ant Elite                rare       ant-elite.jpg
+C023  Winged Ant               rare       winged-ant.jpg
+C024  Ant King                 epic       ant-king.jpg
+C025  Stone Guardian           rare       stone-guardian.jpg
+C026  Priest of the Idol       rare       priest-of-the-idol.jpg
+C027  Idol Knight              rare       idol-knight.jpg
+C028  Statue of God            legendary  statue-of-god.jpg
+C029  Demon Marshal            rare       demon-marshal.jpg
+C030  Gate Warden              rare       gate-warden.jpg
+C031  Void Knight              rare       void-knight.jpg
+C032  Monarch of Destruction   legendary  monarch-of-destruction.jpg
+C033  Iron Dagger              common     iron-dagger.jpg
+C034  Knight Killer            common     knight-killer.jpg
+C035  Kasaka's Venom Fang      rare       kasaka-s-venom-fang.jpg
+C036  Baruka's Dagger          rare       baruka-s-dagger.jpg
+C037  Demon King's Dagger      epic       demon-king-s-dagger.jpg
+C038  Orb of Avarice Staff     epic       orb-of-avarice-staff.jpg
+C039  Shadow Sovereign's Blade legendary  shadow-sovereign-s-blade.jpg
+C040  Monarch Grade Relic      legendary  monarch-grade-relic.jpg
+C041  Beast Monarch            legendary  beast-monarch.jpg
+C042  Insect Monarch           legendary  insect-monarch.jpg
+C043  Frost Monarch            legendary  frost-monarch.jpg
+C044  Plague Monarch           legendary  plague-monarch.jpg
+C045  Iron Body Monarch        legendary  iron-body-monarch.jpg
+C046  Transfiguration Monarch  legendary  transfiguration-monarch.jpg
+C047  White Flames Monarch     legendary  white-flames-monarch.jpg
+C048  Dragon Monarch           mythic     dragon-monarch.jpg
+C049  Shadow Monarch           mythic     shadow-monarch.jpg
+C050  Ruler of Death           legendary  ruler-of-death.jpg
+C051  Ruler of Light           mythic     ruler-of-light.jpg
+C052  Ruler of Harvest         legendary  ruler-of-harvest.jpg
+C053  Ruler of Time            legendary  ruler-of-time.jpg
+C054  Ruler of Gravity         legendary  ruler-of-gravity.jpg
+C055  Ruler of Dreams          legendary  ruler-of-dreams.jpg
+C056  Ruler of Tides           legendary  ruler-of-tides.jpg
+C057  Ruler of Thunder         legendary  ruler-of-thunder.jpg
+C058  Ruler of Silence         legendary  ruler-of-silence.jpg
+C059  Sung Jinwoo              mythic     sung-jinwoo.jpg
+C060  Cha Hae-In               epic       cha-hae-in.jpg
+C061  Baek Yoonho              epic       baek-yoonho.jpg
+C062  Go Gunhee                legendary  go-gunhee.jpg
+C063  Thomas Andre             legendary  thomas-andre.jpg
+C064  Goto Ryuji               epic       goto-ryuji.jpg
+C065  Liu Zhigang              epic       liu-zhigang.jpg
+C066  Christopher Reed         epic       christopher-reed.jpg
+C067  Lennart Niermann         rare       lennart-niermann.jpg
+C068  Woo Jinchul              rare       woo-jinchul.jpg
+C069  Choi Jong-In             epic       choi-jong-in.jpg
+C070  Park Heejin              rare       park-heejin.jpg
+C071  Sung Jinah               uncommon   sung-jinah.jpg
+C072  Esil Radiru              epic       esil-radiru.jpg
+C073  Yoo Jinho                uncommon   yoo-jinho.jpg
+C074  Kim Chul                 uncommon   kim-chul.jpg
+C075  Igris                    legendary  igris.jpg
+C076  Beru                     legendary  beru.jpg
+C077  Tank                     epic       tank.jpg
+C078  Iron                     epic       iron.jpg
+C079  Tusk                     epic       tusk.jpg
+C080  Kaisel                   legendary  kaisel.jpg
+C081  Greed                    rare       greed.jpg
+C082  Fangs                    rare       fangs.jpg
+C083  Jima                     rare       jima.jpg
+C084  Kaibel                   rare       kaibel.jpg
+C085  Bellion                  mythic     bellion.jpg
+C086  Kamish                   legendary  kamish.jpg
+C087  Vulcan                   rare       vulcan.jpg
+C088  Statue of Despair        epic       statue-of-despair.jpg
+C089  Double Dungeon           epic       double-dungeon.jpg
+C090  Red Gate                 epic       red-gate.jpg
+C091  Demon Castle             legendary  demon-castle.jpg
+C092  Jeju Island Raid         rare       jeju-island-raid.jpg
+C093  Instant Dungeon          uncommon   instant-dungeon.jpg
+C094  Dungeon Break            rare       dungeon-break.jpg
+C095  Hunter Guild Hall        uncommon   hunter-guild-hall.jpg
+C096  Hapjeong Subway Gate     common     hapjeong-subway-gate.jpg
+C097  The System               rare       the-system.jpg
+C098  Daily Quest              common     daily-quest.jpg
+C099  Shadow Extraction        legendary  shadow-extraction.jpg
+C100  Shadow Exchange          epic       shadow-exchange.jpg
+C101  Ruler's Authority        legendary  ruler-s-authority.jpg
+C102  Monarch Domain           legendary  monarch-domain.jpg
+C103  Dragon's Fear            epic       dragon-s-fear.jpg
+C104  Stealth                  uncommon   stealth.jpg
+C105  Bloodlust                rare       bloodlust.jpg
+C106  Mana Crystal             uncommon   mana-crystal.jpg
+C107  Rune Stone               rare       rune-stone.jpg
+C108  Hunter License           common     hunter-license.jpg
+C109  Elixir of Life           epic       elixir-of-life.jpg
+
+card-back.jpg  (card back, unused by the bot but handy for your own use)

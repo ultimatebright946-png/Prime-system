@@ -1,0 +1,13 @@
+{
+  "name": "Architect · The System",
+  "short_name": "Architect",
+  "description": "The System from Solo Leveling: awaken, clear gates and rise through the ranks.",
+  "start_url": "/#/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#02040a",
+  "theme_color": "#02040a",
+  "icons": [
+    {"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
